@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url(bgcolor.jpg);
+      /* background: linear-gradient(to right, #ff4d4d, #990000); */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .form-container {
+      background: #fff;
+      padding: 25px 35px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+    .form-container h2 {
+      text-align: center;
+      color: #b30000;
+      margin-bottom: 20px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      font-weight: bold;
+      color: #333;
+      display: block;
+      margin-bottom: 5px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #b30000;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+    input:focus {
+      border-color: #ff3333;
+      box-shadow: 0 0 5px #ff6666;
+    }
+    button {
+      width: 100%;
+      background: #b30000;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff1a1a;
+    }
+    .success-msg {
+      text-align: center;
+      margin-top: 15px;
+      color: green;
+      font-weight: bold;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2> Donor Login</h2>
+    <form action="LoginChecker" method="post">
+      <div class="form-group">
+        <label for="mobile">Mobile Number:</label>
+        <!--<input type="tel" name="username" id="mobile" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required>-->
+        <input type="text" name="username" id="mobile" placeholder="Enter 10-digit number" required>
+
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="Enter Password" required>
+        </div>
+
+      <button type="submit">Login</button>
+      <button style="margin-top: 20px;" type="submit"><a style="text-decoration: none;color: white;" href="home.html">Go To Home </a></button>
+    </form>
+    
+  </div>
+
+  
+
+</body>
+</html>

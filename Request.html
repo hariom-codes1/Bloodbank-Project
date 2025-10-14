@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+    <style>
+        body {
+           background-image: url(bgcolor.jpg);     /* background color */
+            display: flex;               /* flexbox use */
+            justify-content: center;     /* horizontal center */
+            align-items: center;         /* vertical center */
+            height: 100vh;               /* full screen height */
+            margin: 0;                   /* default margin hata diya */
+            font-family: Arial, sans-serif;
+        }
+       
+        h2 {
+            text-align: center;
+        }
+        table td {
+            padding: 8px;
+        }
+        .form-container {
+      background: #fff;
+      padding: 25px 35px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+    
+    
+    label {
+      font-weight: bold;
+      color: #333;
+      display: block;
+      margin-bottom: 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #b30000;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: #ff3333;
+      box-shadow: 0 0 5px #ff6666;
+    }
+    .gender-options {
+      display: flex;
+      gap: 15px;
+    }
+    .gender-options label {
+      font-weight: normal;
+    }
+    .button {
+      width: 100%;
+      background: #b30000;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .button:hover {
+      background: #ff1a1a;
+    }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Blood Request Form</h2>
+        <form action="RequestServlet" method="post">
+            <table>
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text" name="name" required placeholder="enter your name"></td>
+                </tr>
+                <tr> 
+                    <td>Age:</td>
+                    <td><input type="number" name="age" required placeholder="enter your age"></td>
+                </tr>
+<!--                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" name="password" required placeholder="enter your name"></td>
+                </tr>-->
+               
+                <tr>
+                    <td>Blood Group:</td>
+                    <td>
+                        <select name="bloodgroup" id="blood" required>
+                        <option value="">--Select--</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Health ID:</td>
+                    <td><input name="healthid" type="text" id="hid" placeholder="af available then write otherwise blank it"></td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <div  class="gender-options">
+                        <input type="radio" id="male" name="gender" value="Male" required>
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+                        <input type="radio" id="other" name="gender" value="Other">
+                        <label for="other">Other</label>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mobile Number:</td>
+                    <td><input name="mobile" type="tel" id="mobile" pattern="[0-9]{10}" placeholder="10-digit number" ></td>
+                </tr>
+                <tr>
+                    <td>Address:</td>
+                    <td><textarea name="address" id="address" rows="3" ></textarea></td>
+                </tr>
+                <tr>
+                    <td>Pincode:</td>
+                    <td> <input name="pincode" type="text" id="pincode" pattern="[0-9]{6}" ></td>
+                </tr>
+                 <tr>
+                    <td colspan="2" style="text-align:center;">
+                        <br>
+                        <input class="button" type="submit" value="Request">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align:center;">
+                        <br>
+                        <button class="button" ><a style="text-decoration: none;color: white;" href="home.html">Go To Home </a></button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>
